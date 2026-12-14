@@ -6,7 +6,7 @@ A modern and responsive digital clock built using HTML, CSS, and JavaScript.
 
 - Displays the current time in real time
 - Shows the current date and day
-- 12-hour and 24-hour time formats
+- Displays time in both 12-hour and 24-hour time formats
 - Updates automatically every second
 - Modern and clean user interface
 - Responsive design for different screen sizes
